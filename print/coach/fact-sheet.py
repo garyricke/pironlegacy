@@ -18,7 +18,7 @@ html = f"""<!DOCTYPE html>
 @page{{size:letter;margin:.45in .55in .45in}}
 :root{{--red:#AC161D;--gold:#FACC08;--ink:#141414;--muted:#5b5b5b;--line:#e4e0d8}}
 *{{box-sizing:border-box}}
-body{{margin:0;font:9pt/1.38 'Open Sans',sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+body{{margin:0;font:8.8pt/1.34 'Open Sans',sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 .head{{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:4px solid var(--red);padding-bottom:10px;margin-bottom:6px}}
 .kick{{font:800 8pt/1 'Montserrat',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}}
 h1{{font:400 28pt/.95 'Bebas Neue',sans-serif;margin:6px 0 0;letter-spacing:.01em;text-wrap:balance}}
@@ -27,7 +27,7 @@ h1{{font:400 28pt/.95 'Bebas Neue',sans-serif;margin:6px 0 0;letter-spacing:.01e
 .chk{{background:#e4f0ff;border-bottom:1px dashed #36c;padding:0 .1em}}
 table{{width:100%;border-collapse:collapse}}
 th{{font:800 7.6pt/1 'Montserrat',sans-serif;letter-spacing:.12em;text-transform:uppercase;text-align:left;color:#fff;background:var(--ink);padding:7px 8px}}
-td{{padding:4px 8px;border-bottom:1px solid var(--line);vertical-align:top;text-wrap:pretty}}
+td{{padding:3.5px 8px;border-bottom:1px solid var(--line);vertical-align:top;text-wrap:pretty}}
 tr{{break-inside:avoid}}
 tr:nth-child(even) td{{background:#faf8f3}}
 td:first-child{{font-weight:700;width:24%}}

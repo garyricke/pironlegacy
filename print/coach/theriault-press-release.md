@@ -36,7 +36,7 @@ Together, the Gaspari and Piron Bulldogs went 282–112. Piron is a member of th
 
 "[Quote from Dennis Piron]"
 
-Piron retired from teaching in 2026 after [__] years in the classroom, where he led the school's INCubatoredu entrepreneurship course. The community-funded Dennis Piron Legacy Scholarship, endowed through the Batavia Foundation for Educational Excellence, will support Batavia students headed to college, trade school or an apprenticeship. Learn more at pironlegacy.org.
+Piron retired from teaching in 2026 after 26 years in the classroom, where he led the school's INCubatoredu entrepreneurship course. The community-funded Dennis Piron Legacy Scholarship, endowed through the Batavia Foundation for Educational Excellence, will support Batavia students headed to college, trade school or an apprenticeship. Learn more at pironlegacy.org.
 
 \###
 
