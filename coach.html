@@ -133,10 +133,11 @@ table.facts td:last-child{font-size:.82rem;color:var(--muted);width:30%}
 <section id="release">
   <div class="wrap">
     <h2>Press release</h2>
-    <p class="sub">Download the Word version to fill in the blanks, or copy the text straight into the website or an email.</p>
+    <p class="sub">Download the Word version to fill in the blanks, copy the text straight into an email, or copy the HTML for a website editor.</p>
     <div class="row">
       <a class="btn" href="/print/coach/Theriault-head-coach-press-release-DRAFT.docx" download><svg class="i" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>Download Word (.docx)</a>
       <button class="btn ghost copy-el" type="button" data-el="rel-text"><svg class="i" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy release text</span></button>
+      <button class="btn ghost copy-html" type="button" data-el="rel-text" title="Clean HTML markup for a website editor or CMS"><svg class="i" viewBox="0 0 24 24"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg><span>Copy release HTML</span></button>
     </div>
 
     <div class="release" id="rel-text">
@@ -356,9 +357,26 @@ document.getElementById('photo-grid').innerHTML=PH.map(([id,v,t])=>{const n=id.s
   <div class="meta"><div class="t">${esc(t)}</div><div class="d">Photo: Ced Jay Photography</div>
   <a class="dl" href="${CL}/fl_attachment:piron-${n}/v${v}/piron-legacy/${id}.jpg">${DL}Download full resolution</a></div></div>`}).join('');
 
+// Clean, class-free markup of the release for pasting into a website editor's HTML view.
+function releaseHTML(el){
+  const c=el.cloneNode(true);
+  c.querySelectorAll('span.tbd,span.chk').forEach(x=>x.replaceWith(...x.childNodes));
+  const out=[];
+  for(const n of c.children){
+    const h=n.innerHTML.replace(/\s+/g,' ').trim(); if(!h) continue;
+    if(n.classList.contains('fir')) out.push(`<p><strong>${h}</strong></p>`);
+    else if(n.tagName==='H3') out.push(`<h1>${h}</h1>`);
+    else if(n.classList.contains('deck')) out.push(`<p><em>${h}</em></p>`);
+    else if(n.tagName==='H4') out.push(`<h2>${h}</h2>`);
+    else if(n.tagName==='P') out.push(`<p>${h.replace(/ class="[^"]*"/g,'')}</p>`);
+    else out.push(`<p>${h}</p>`);
+  }
+  return out.join('\n\n')+'\n';
+}
 document.addEventListener('click',async e=>{
-  const b=e.target.closest('.copy,.copy-el'); if(!b) return;
-  const t=b.dataset.t ?? document.getElementById(b.dataset.el).innerText;
+  const b=e.target.closest('.copy,.copy-el,.copy-html'); if(!b) return;
+  const t=b.classList.contains('copy-html') ? releaseHTML(document.getElementById(b.dataset.el))
+        : b.dataset.t ?? document.getElementById(b.dataset.el).innerText;
   try{await navigator.clipboard.writeText(t)}catch{return}
   const lab=b.querySelector('span')||b, old=lab.textContent;
   b.classList.add('done'); lab.textContent='Copied';
