@@ -86,6 +86,11 @@ const SHARED_PATHS = [
   // application, for committee review. Remove /apply here when it opens.
   /^\/notes(\.html)?(\/|$)/,
   /^\/apply(\.html)?(\/|$)/,
+  // /coach + its files: press kit for the BHS head-coach announcement
+  // (Mike Theriault succeeds Dennis Piron), Dec 2026. EMBARGOED until the
+  // school announces; move it out of this list only once BHS has posted.
+  /^\/coach(\.html)?(\/|$)/,
+  /^\/print\/coach(\/|$)/,
 ];
 
 /* ── Tier 1c: committee ────────────────────────────────────────────────── */
