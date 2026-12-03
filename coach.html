@@ -177,13 +177,12 @@ table.facts td:last-child{font-size:.82rem;color:var(--muted);width:30%}
     </div>
 
     <h3 class="em-h" id="media-email-h">Media email</h3>
-    <p class="sub">The release formatted to paste into an email to reporters, with buttons for the fact sheet, both coach bios, Coach Piron’s full statement and a photo download. Click copy, then paste into a new email. It always matches the release&nbsp;above.</p>
+    <p class="sub">The release formatted to paste into an email to reporters, with buttons for the fact sheet, both coach bios and Coach Piron’s full statement. Photos are not offered for&nbsp;download. Click copy, then paste into a new email. It always matches the release&nbsp;above.</p>
     <div class="row">
       <button class="btn copy-email" type="button"><svg class="i" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><span>Copy media email</span></button>
       <a class="btn ghost" href="https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796323143/piron-legacy/coach/media/Theriault-Piron-fact-sheet.pdf" target="_blank" rel="noopener">Media fact sheet (PDF)</a>
       <a class="btn ghost" href="https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796322190/piron-legacy/coach/media/Theriault-Piron-bios.pdf" target="_blank" rel="noopener">Coach bios (PDF)</a>
       <a class="btn ghost" href="https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796323534/piron-legacy/coach/media/Piron-statement.pdf" target="_blank" rel="noopener">Piron statement (PDF)</a>
-      <a class="btn ghost" href="https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796326736/piron-legacy/coach/media/Batavia-football-photos.zip">Photos (ZIP)</a>
     </div>
     <div class="em-prev" id="media-email"></div>
   </div>
@@ -451,7 +450,6 @@ const MEDIA={
   hero:'https://res.cloudinary.com/dsbllwpbh/image/upload/f_jpg,q_auto:good,w_1200/v1796305598/piron-legacy/coach/announce-wide.png',
   facts:'https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796323143/piron-legacy/coach/media/Theriault-Piron-fact-sheet.pdf',
   bios:'https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796322190/piron-legacy/coach/media/Theriault-Piron-bios.pdf',
-  photos:'https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796326736/piron-legacy/coach/media/Batavia-football-photos.zip',
   statement:'https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796323534/piron-legacy/coach/media/Piron-statement.pdf'};
 function mediaEmailHTML(el){
   const c=el.cloneNode(true);
@@ -460,7 +458,7 @@ function mediaEmailHTML(el){
   const btn=(href,label)=>`<td bgcolor="#AC161D" style="background-color:#AC161D;border-radius:6px;padding:10px 16px;"><a href="${href}" style="color:#ffffff;text-decoration:none;font-weight:bold;font-size:14px;font-family:Arial,Helvetica,sans-serif;"><font color="#ffffff">${label}</font></a></td>`;
   const gap='<td width="8" style="font-size:0;line-height:0;">&nbsp;</td>';
   const row='<tr><td colspan="3" height="8" style="font-size:0;line-height:0;">&nbsp;</td></tr>';
-  const buttons=`<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:4px 0 22px;"><tr>${btn(MEDIA.facts,'Fact sheet (PDF)')}${gap}${btn(MEDIA.bios,'Coach bios (PDF)')}</tr>${row}<tr>${btn(MEDIA.statement,'Coach Piron’s statement (PDF)')}${gap}${btn(MEDIA.photos,'Download photos')}</tr></table>`;
+  const buttons=`<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:4px 0 22px;"><tr>${btn(MEDIA.facts,'Fact sheet (PDF)')}${gap}${btn(MEDIA.bios,'Coach bios (PDF)')}</tr>${row}<tr>${btn(MEDIA.statement,'Coach Piron’s statement (PDF)')}</tr></table>`;
   const out=[`<img src="${MEDIA.hero}" width="600" alt="Batavia names Mike Theriault head football coach" style="display:block;width:600px;max-width:100%;height:auto;border:0;margin:0 0 18px;">`];
   for(const n of c.children){
     const h=n.innerHTML.replace(/\s+/g,' ').trim(); if(!h) continue;
@@ -468,7 +466,7 @@ function mediaEmailHTML(el){
     else if(n.tagName==='H3') out.push(`<h1 style="margin:0 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:26px;line-height:1.2;color:#141414;">${h}</h1>`);
     else if(n.classList.contains('deck')) out.push(`<p style="margin:0 0 18px;font-size:16px;line-height:1.5;font-style:italic;color:#444444;">${h}</p>`, buttons);
     else if(n.tagName==='H4') out.push(`<h2 style="margin:22px 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:18px;color:#141414;">${h}</h2>`);
-    else if(n.classList.contains('end')) out.push(`<p style="margin:18px 0 6px;font-size:14px;color:#1a1a1a;"><b>Fact sheet, bios, Coach Piron’s full statement and photos:</b></p>`, buttons, `<p style="margin:6px 0 18px;text-align:center;letter-spacing:4px;color:#1a1a1a;">###</p>`);
+    else if(n.classList.contains('end')) out.push(`<p style="margin:18px 0 6px;font-size:14px;color:#1a1a1a;"><b>Fact sheet, bios and Coach Piron’s full statement:</b></p>`, buttons, `<p style="margin:6px 0 18px;text-align:center;letter-spacing:4px;color:#1a1a1a;">###</p>`);
     else out.push(`<p style="${P}">${h.replace(/ class="[^"]*"/g,'')}</p>`);
   }
   return `<div style="max-width:600px;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a;">${out.join('\n')}</div>`;
