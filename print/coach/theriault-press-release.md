@@ -1,8 +1,6 @@
 ---
-title: "DRAFT — Batavia names Mike Theriault head football coach"
+title: "Batavia names Mike Theriault head football coach"
 ---
-
-**[DRAFT. Fill every item in square brackets before release. Items marked (confirm) come from public sources and should be checked.]**
 
 BATAVIA HIGH SCHOOL ATHLETICS · FOR IMMEDIATE RELEASE · December 4, 2026
 
@@ -34,7 +32,9 @@ In 16 seasons as head coach, Piron went 159–32, including 37–13 in the playo
 
 Together, the Gaspari and Piron Bulldogs went 282–112. Piron is a member of the Illinois High School Football Coaches Association Hall of Fame (Class of 2026), and he co-founded the Jr. Bulldog Camp and Batavia Youth Football, the youth program Theriault now leads.
 
-"[Quote from Dennis Piron]"
+"Batavia has always been my home," Piron said. "To have had the opportunity to lead a program that has been such a big part of our lives, right here in my hometown, is something I will always be grateful for."
+
+"I am incredibly proud of what we have built together, and I am excited for Coach Theriault as he takes on this opportunity," he added. "He has my full support, and I wish him, the coaches, and our players nothing but success. This isn't goodbye to Batavia Football. I will always be a Bulldog."
 
 Piron retired from teaching in 2026 after 26 years in the classroom, where he led the school's INCubatoredu entrepreneurship course. The community-funded Dennis Piron Legacy Scholarship, endowed through the Batavia Foundation for Educational Excellence, will support Batavia students headed to college, trade school or an apprenticeship. Learn more at pironlegacy.org.
 

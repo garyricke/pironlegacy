@@ -7,3 +7,4 @@ next-chapter-square 1080 1080
 mentor-square 1080 1080
 quote-theriault 1080 1080
 quote-anderson 1080 1080
+quote-piron 1080 1080

@@ -187,5 +187,8 @@ quote("quote-theriault",
 quote("quote-anderson",
       "Mike&rsquo;s passion for the game, commitment to developing young men, and dedication to the Bulldog community make him a great fit to lead our football&nbsp;program.",
       "MARK ANDERSON", "Associate Principal, Operations &amp;&nbsp;Athletics", size=50)
+quote("quote-piron",
+      "This isn&rsquo;t goodbye to Batavia&nbsp;Football.<br>I will always be a&nbsp;Bulldog.",
+      "DENNIS PIRON", "Head Football Coach, 2011&ndash;2026", size=74)
 
 (HERE / "graphics.txt").write_text("\n".join(f"{n} {w} {h}" for n, w, h in G) + "\n")

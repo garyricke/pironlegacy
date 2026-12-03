@@ -41,9 +41,9 @@ a{{color:var(--red);text-decoration:none}}
 <div class="head">
   <div><div class="kick">Batavia Bulldog Football · Fact sheet</div>
   <h1>Mike Theriault named head coach, succeeding Dennis&nbsp;Piron</h1></div>
-  <div class="tag">Draft<br>Embargoed until BHS&nbsp;announces</div>
+  <div class="tag">Internal copy<br>Embargoed until Dec&nbsp;4</div>
 </div>
-<p class="note">Every number in the press kit, with where it came from. <span class="chk">Blue</span> marks a fact still to be confirmed before&nbsp;release.</p>
+<p class="note">Every number in the press kit, with where it came&nbsp;from.</p>
 {table}
 <div class="foot"><span><b>Media contact:</b> Mark Anderson, Associate Principal, Operations &amp; Athletics, Batavia High School · 630.937.8614 · mark.anderson@bps101.net</span><span>Full press&nbsp;kit: pironlegacy.org/coach</span></div>
 </body>
@@ -63,7 +63,7 @@ for r in rows:
     keep.append(r)
 mtable = '<table class="facts">' + "\n".join(keep) + "</table>"
 media = html.replace(table, mtable)
-media = media.replace('<div class="tag">Draft<br>Embargoed until BHS&nbsp;announces</div>', '<div class="tag">Batavia High School<br>December&nbsp;4,&nbsp;2026</div>')
+media = media.replace('<div class="tag">Internal copy<br>Embargoed until Dec&nbsp;4</div>', '<div class="tag">Batavia High School<br>December&nbsp;4,&nbsp;2026</div>')
 media = re.sub(r'<p class="note">.*?</p>', '<p class="note">Key facts for the December&nbsp;4,&nbsp;2026 announcement that Mike Theriault succeeds Dennis Piron as Batavia’s head football&nbsp;coach.</p>', media, flags=re.S)
 media = media.replace("td:last-child{{width:26%;font-size:7.9pt;color:var(--muted)}}", "")
 media = media.replace("td:last-child{width:26%;font-size:7.9pt;color:var(--muted)}", "td:first-child{width:30%}")
