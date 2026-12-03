@@ -183,7 +183,7 @@ table.facts td:last-child{font-size:.82rem;color:var(--muted);width:30%}
       <a class="btn ghost" href="https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796323143/piron-legacy/coach/media/Theriault-Piron-fact-sheet.pdf" target="_blank" rel="noopener">Media fact sheet (PDF)</a>
       <a class="btn ghost" href="https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796322190/piron-legacy/coach/media/Theriault-Piron-bios.pdf" target="_blank" rel="noopener">Coach bios (PDF)</a>
       <a class="btn ghost" href="https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796323534/piron-legacy/coach/media/Piron-statement.pdf" target="_blank" rel="noopener">Piron statement (PDF)</a>
-      <a class="btn ghost" href="https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796322191/piron-legacy/coach/media/Batavia-football-photos.zip">Photos (ZIP)</a>
+      <a class="btn ghost" href="https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796326736/piron-legacy/coach/media/Batavia-football-photos.zip">Photos (ZIP)</a>
     </div>
     <div class="em-prev" id="media-email"></div>
   </div>
@@ -202,7 +202,7 @@ table.facts td:last-child{font-size:.82rem;color:var(--muted);width:30%}
 <section id="photos">
   <div class="wrap">
     <h2>Photos</h2>
-    <p class="sub">Coach Theriault’s photos come from Mike himself (the cutout has the background removed, ready to drop onto any design). Coach Piron’s sideline photos are cleared for use with the credit <b>“Photo: Ced Jay Photography”</b>.</p>
+    <p class="sub">Coach Theriault’s photos come from Mike himself, including sideline shots from his 2025 freshman season (the cutout has the background removed, ready to drop onto any&nbsp;design). Coach Piron’s sideline photos are cleared for use with the credit <b>“Photo: Ced Jay Photography”</b>.</p>
     <h3 style="font-size:1.05rem;margin:0 0 14px">Coach Theriault</h3>
     <div class="grid" id="photo-grid-m" style="margin-bottom:34px"></div>
     <h3 style="font-size:1.05rem;margin:0 0 14px">Coach Piron</h3>
@@ -411,6 +411,10 @@ document.getElementById('posts').innerHTML=POSTS.map(p=>`
 
 const MPH=[['bataviail/pages/bulldog-nation/mike/portrait-interview',1793304083,'Coach Theriault, portrait','jpg'],
  ['piron-legacy/coach/mike-cutout',1796305475,'Portrait cutout (transparent PNG)','png'],
+ ['piron-legacy/coach/mike-action-01',1796326681,'Talking to the team, Glenbard North\u00a0(2025)','jpg'],
+ ['piron-legacy/coach/mike-action-02',1796326681,'On the sideline at Lake\u00a0Park\u00a0(2025)','jpg'],
+ ['piron-legacy/coach/mike-action-03',1796326682,'With a player at Lake\u00a0Park\u00a0(2025)','jpg'],
+ ['piron-legacy/coach/mike-action-04',1796326683,'Team talk at Lake\u00a0Park\u00a0(2025)','jpg'],
  ['bataviail/pages/bulldog-nation/mike/benedictine-31-sharp',1793726453,'#31 at Benedictine University','jpg'],
  ['bataviail/pages/bulldog-nation/mike/camp-sponsors-2019',1793302951,'Theriault and Piron, 2019 summer camp','jpg']];
 document.getElementById('photo-grid-m').innerHTML=MPH.map(([id,v,t,ext])=>{const n=id.split('/').pop();const png=ext==='png', pad=png||n.includes('camp');return `
@@ -447,7 +451,7 @@ const MEDIA={
   hero:'https://res.cloudinary.com/dsbllwpbh/image/upload/f_jpg,q_auto:good,w_1200/v1796305598/piron-legacy/coach/announce-wide.png',
   facts:'https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796323143/piron-legacy/coach/media/Theriault-Piron-fact-sheet.pdf',
   bios:'https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796322190/piron-legacy/coach/media/Theriault-Piron-bios.pdf',
-  photos:'https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796322191/piron-legacy/coach/media/Batavia-football-photos.zip',
+  photos:'https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796326736/piron-legacy/coach/media/Batavia-football-photos.zip',
   statement:'https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796323534/piron-legacy/coach/media/Piron-statement.pdf'};
 function mediaEmailHTML(el){
   const c=el.cloneNode(true);
