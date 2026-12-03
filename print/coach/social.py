@@ -107,9 +107,9 @@ def thanks(name, w, h):
   <div class="kick">Batavia Bulldog Football</div>
   <div class="bebas big">THANK YOU,<br><b>COACH PIRON</b></div>
   <div class="stats">
-    <div class="st"><div class="sv">16</div><div class="sl">Seasons as head&nbsp;coach</div></div>
-    <div class="st"><div class="sv">2013</div><div class="sl">Class 6A state&nbsp;champions</div></div>
-    <div class="st"><div class="sv">38</div><div class="sl">Years with the&nbsp;program</div></div>
+    <div class="st"><div class="sv">159</div><div class="sl">Wins as head&nbsp;coach</div></div>
+    <div class="st"><div class="sv">2</div><div class="sl">State championships 2013&nbsp;&amp;&nbsp;2017</div></div>
+    <div class="st"><div class="sv">11</div><div class="sl">Conference titles</div></div>
   </div>
 </div>
 <div class="tagb tag">Once a Bulldog, always a&nbsp;Bulldog.</div>"""
@@ -132,7 +132,7 @@ G.append(page("next-chapter-square", 1080, 1080, f"""
 .bar{{position:absolute;left:0;right:0;top:700px;height:8px;background:var(--red)}}
 .wrap{{position:absolute;left:60px;right:60px;top:748px}}
 .big{{font-size:120px;color:#fff;margin-top:14px}}
-.line{{font:600 25px/1.4 'Open Sans',sans-serif;color:rgba(255,255,255,.85);margin-top:14px}}
+.line{{font:600 25px/1.4 'Open Sans',sans-serif;color:rgba(255,255,255,.85);margin-top:14px;text-wrap:balance}}
 .credit{{left:16px;top:14px;font-size:12px;z-index:2}}""", """
 <div class="ph l"><div class="lab"><div class="n">COACH PIRON</div><div class="y">HEAD COACH · 2011&ndash;2026</div></div></div>
 <div class="ph r"><div class="lab"><div class="n" style="color:var(--gold)">COACH THERIAULT</div><div class="y">BATAVIA CLASS OF 2009</div></div></div>
@@ -141,7 +141,7 @@ G.append(page("next-chapter-square", 1080, 1080, f"""
 <div class="wrap">
   <div class="kick">Batavia Bulldog Football</div>
   <div class="bebas big">THE NEXT CHAPTER</div>
-  <div class="line">Sixteen seasons and a state title. Now the whistle passes to a Bulldog he&nbsp;mentored.</div>
+  <div class="line">Sixteen seasons and two state titles. Now the whistle passes to a Bulldog he&nbsp;mentored.</div>
 </div>"""))
 
 # ── C2. MENTOR (the 2019 camp-sponsor photo of the two of them) ──────────

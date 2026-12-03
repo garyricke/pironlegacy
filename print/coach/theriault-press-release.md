@@ -10,7 +10,7 @@ BATAVIA HIGH SCHOOL ATHLETICS · FOR IMMEDIATE RELEASE · [date]
 
 *A Bulldog alum and longtime assistant succeeds Dennis Piron, who retires after 16 seasons as head coach and 38 years with the program*
 
-**BATAVIA, Ill.** — Batavia High School has named Mike Theriault its next head football coach. Theriault, a 2009 Batavia graduate, is in his 13th year teaching and coaching at Batavia High School. He succeeds Dennis Piron, who is retiring from coaching after 16 seasons as head coach and 38 years with the program (confirm).
+**BATAVIA, Ill.** — Batavia High School has named Mike Theriault its next head football coach. Theriault, a 2009 Batavia graduate, is in his 13th year teaching and coaching at Batavia High School. He succeeds Dennis Piron, who is retiring from coaching after 16 seasons as head coach and 38 years with the program.
 
 "Mike's passion for the game, commitment to developing young men, and dedication to the Bulldog community make him a great fit to lead our football program," said Mark Anderson, Batavia's Associate Principal for Operations and Athletics. "We are excited for this next chapter of Bulldog Football!"
 
@@ -26,11 +26,11 @@ After a year as a math aide at Glenbard South, he came home to Batavia High Scho
 
 ## The Piron era
 
-Piron, himself a Batavia graduate who played for the Bulldogs from 1980 to 1983, took over as head coach in 2011 (confirm) after [__ years as an assistant / defensive coordinator] under Gaspari. In 2013 he led Batavia to its first state championship, a 34–14 win over Richards in the Class 6A title game that capped a 13–1 season.
+Piron, himself a Batavia graduate who played for the Bulldogs from 1980 to 1983, joined the staff in 1989 as the sophomore coach. He spent 20 seasons, 1991 to 2010, as Gaspari's varsity defensive coordinator before taking over as head coach in 2011.
 
-Under Piron the Bulldogs reached the playoffs in every one of his 16 seasons (confirm), [won __ conference titles] and reached the Class 7A semifinals in 2025. His 2026 team finished 8–3, second in the DuKane Conference, and won a first-round playoff game. He finishes with a record of [___–___] as head coach.
+In 16 seasons as head coach, Piron went 159–32, including 37–13 in the playoffs. His teams won state championships in 2013 and 2017, the first two in program history, finished as state runner-up in 2022 and 2024, and reached the semifinals in 2011, 2018, 2023 and 2025. The Bulldogs won 11 conference titles under Piron, and 19 of his players earned first-team all-state honors. His 2026 team finished 8–3, second in the DuKane Conference, and won a first-round playoff game.
 
-Since Batavia's first playoff trip in 1991, the Gaspari and Piron Bulldogs have gone 279–111 with 29 playoff appearances (confirm). [Optional: Hall of Fame induction, March 2026 — confirm the exact organization.]
+Together, the Gaspari and Piron Bulldogs went 282–112. Piron is a member of the Illinois High School Football Coaches Association Hall of Fame (Class of 2026), and he co-founded the Jr. Bulldog Camp and Batavia Youth Football, the youth program Theriault now leads.
 
 "[Quote from Dennis Piron]"
 
