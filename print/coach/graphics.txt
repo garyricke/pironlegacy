@@ -4,5 +4,6 @@ announce-wide 1200 675
 thanks-feed 1080 1350
 thanks-story 1080 1920
 next-chapter-square 1080 1080
+mentor-square 1080 1080
 quote-theriault 1080 1080
 quote-anderson 1080 1080

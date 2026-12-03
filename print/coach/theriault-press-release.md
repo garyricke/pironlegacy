@@ -10,7 +10,7 @@ BATAVIA HIGH SCHOOL ATHLETICS · FOR IMMEDIATE RELEASE · [date]
 
 *A Bulldog alum and longtime assistant succeeds Dennis Piron, who retires after 16 seasons as head coach and 38 years with the program*
 
-**BATAVIA, Ill.** — Batavia High School has named Mike Theriault its next head football coach. Theriault, a 2009 Batavia graduate, has served on the Bulldog coaching staff for [__ years]. He succeeds Dennis Piron, who is retiring from coaching after 16 seasons as head coach and 38 years with the program (confirm).
+**BATAVIA, Ill.** — Batavia High School has named Mike Theriault its next head football coach. Theriault, a 2009 Batavia graduate, is in his 13th year teaching and coaching at Batavia High School. He succeeds Dennis Piron, who is retiring from coaching after 16 seasons as head coach and 38 years with the program (confirm).
 
 "Mike's passion for the game, commitment to developing young men, and dedication to the Bulldog community make him a great fit to lead our football program," said Mark Anderson, Batavia's Associate Principal for Operations and Athletics. "We are excited for this next chapter of Bulldog Football!"
 
@@ -18,7 +18,7 @@ BATAVIA HIGH SCHOOL ATHLETICS · FOR IMMEDIATE RELEASE · [date]
 
 Theriault played two varsity seasons for Batavia under Coach Mike Gaspari, earning all-conference honors and serving as a team captain as a senior (confirm). He went on to play linebacker at Benedictine University from 2009 to 2012 (confirm).
 
-He returned to Batavia in [year] and has coached [position groups / levels]. [Youth program role.] At Batavia High School he is also the Work-Based Learning Coordinator, an Education Pathways instructor and an assistant track and field coach.
+After a year as a math aide at Glenbard South, he came home to Batavia High School. He has been the Bulldogs' head freshman football coach for about a dozen years and helps run the program's strength and speed training. He also coaches the jumps and sprints in track and field, serves as president of Batavia Youth Football, and founded the Batavia Track Club, which brings high school athletes back to coach fifth- through eighth-graders. In the classroom he is the school's Work-Based Learning Coordinator and teaches its Education Pathways course for future teachers. [Optional: He and his wife, Bridgett, have three daughters.]
 
 "It is an honor to carry on the Bulldog legacy and to follow in the footsteps of Coach Gaspari and Coach Piron," Theriault said. "Coach Piron is one of my greatest mentors, on the field and in every part of life, and I am so excited to keep building our program on the great work that he and Coach Gaspari have done."
 

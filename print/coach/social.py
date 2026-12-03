@@ -36,37 +36,44 @@ def page(name, w, h, css, body):
 
 G = []
 
-# ── A. ANNOUNCEMENT (typographic; works without a headshot) ──────────────
+# ── A. ANNOUNCEMENT (Mike cutout from his Oct 28 2026 interview portrait,
+#    background removed at Cloudinary, hosted as piron-legacy/coach/mike-cutout) ──
+MIKE = f"{CL}/f_png,q_auto:best,h_1300/v1796305475/piron-legacy/coach/mike-cutout.png"
+META = ["Batavia Class of 2009", "13 years coaching at BHS", "President, Batavia Youth&nbsp;Football"]
 def announce(name, w, h):
-    s = w / 1080  # scale
     tall = h / w > 1.5
     wide = w / h > 1.4
     if wide:
         css = f"""
-.stripe{{left:-5%;width:110%;top:62%;height:60%}}
-.wrap{{position:absolute;left:70px;top:70px;right:70px}}
-.intro{{font:800 30px/1 'Montserrat',sans-serif;letter-spacing:.14em;color:#fff;margin-top:34px;text-transform:uppercase}}
+.stripe{{left:-5%;width:110%;top:64%;height:60%}}
+.mike{{position:absolute;right:30px;bottom:0;height:{int(h*.97)}px}}
+.wrap{{position:absolute;left:64px;top:62px;width:700px}}
+.intro{{font:800 26px/1 'Montserrat',sans-serif;letter-spacing:.14em;color:#fff;margin-top:30px;text-transform:uppercase}}
 .hc{{font-size:150px;color:#fff;margin-top:6px}}
-.name{{font-size:118px;color:var(--gold);margin-top:2px}}
-.meta{{font:700 25px/1.4 'Montserrat',sans-serif;color:#fff;margin-top:26px;letter-spacing:.02em}}
-.tagw{{position:absolute;left:70px;bottom:46px}}"""
+.name{{font-size:112px;color:var(--gold);margin-top:2px}}
+.meta{{font:700 22px/1.45 'Montserrat',sans-serif;color:#fff;margin-top:26px}}
+.tagw{{position:absolute;left:64px;bottom:40px}}"""
     else:
+        mh = int(h * (.48 if tall else .52))
         css = f"""
-.stripe{{left:-10%;width:120%;top:{72 if not tall else 70}%;height:70%}}
-.wrap{{position:absolute;left:{80*s}px;right:{80*s}px;top:{(470 if tall else 170)*s}px}}
-.intro{{font:800 {38*s}px/1 'Montserrat',sans-serif;letter-spacing:.14em;color:#fff;margin-top:{70*s}px;text-transform:uppercase}}
-.hc{{font-size:{228*s}px;color:#fff;margin-top:{10*s}px}}
-.name{{font-size:{184*s}px;color:var(--gold);margin-top:{8*s}px}}
-.meta{{font:700 {32*s}px/1.45 'Montserrat',sans-serif;color:#fff;margin-top:{(60 if tall else 44)*s}px;letter-spacing:.02em}}
-.tagw{{position:absolute;left:{80*s}px;bottom:{(170 if tall else 70)*s}px}}"""
-    body = """
+.stripe{{left:-10%;width:120%;top:{70 if tall else 72}%;height:70%}}
+.mike{{position:absolute;right:-10px;bottom:0;height:{mh}px}}
+.wrap{{position:absolute;left:80px;right:80px;top:{260 if tall else 90}px;z-index:2}}
+.intro{{font:800 38px/1 'Montserrat',sans-serif;letter-spacing:.14em;color:#fff;margin-top:60px;text-transform:uppercase}}
+.hc{{font-size:228px;color:#fff;margin-top:10px}}
+.name{{font-size:184px;color:var(--gold);margin-top:8px}}
+.meta{{font:700 29px/1.5 'Montserrat',sans-serif;color:#fff;margin-top:{60 if tall else 40}px;width:520px}}
+.tagw{{position:absolute;left:80px;bottom:{170 if tall else 64}px;width:440px}}"""
+    sep = "<br>"
+    body = f"""
 <div class="stripe"></div>
+<img class="mike" src="{MIKE}" alt="">
 <div class="wrap">
   <div class="kick">Batavia Bulldog Football</div>
   <div class="intro">Introducing your</div>
   <div class="bebas hc">HEAD COACH</div>
   <div class="bebas name">MIKE THERIAULT</div>
-  <div class="meta">Batavia Class of 2009<br>Bulldog assistant coach""" + (" · " if wide else "<br>") + """Former Benedictine linebacker</div>
+  <div class="meta">{sep.join(META)}</div>
 </div>
 <div class="tagw tag">&ldquo;It&rsquo;s a great day to be a&nbsp;Bulldog!&rdquo;</div>"""
     G.append(page(name, w, h, css, body))
@@ -111,30 +118,49 @@ def thanks(name, w, h):
 thanks("thanks-feed", 1080, 1350)
 thanks("thanks-story", 1080, 1920)
 
-# ── C. THE NEXT CHAPTER (handoff, square) ────────────────────────────────
-img = CJ2("c_fill,ar_1:2,g_auto:faces,w_540,q_auto:good")
+# ── C. THE NEXT CHAPTER (handoff, square: Piron left, Theriault right) ─────
+pimg = CJ2("c_fill,ar_540:700,g_auto:faces,w_540,q_auto:good")
+mimg = f"{CL}/c_fill,ar_540:700,g_faces,w_540,q_auto:good/v1793304083/bataviail/pages/bulldog-nation/mike/portrait-interview.jpg"
 G.append(page("next-chapter-square", 1080, 1080, f"""
-.photo{{position:absolute;left:0;top:0;width:540px;height:1080px;background:url('{img}') center/cover}}
-.photo:after{{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent 60%,var(--ink))}}
-.wrap{{position:absolute;left:580px;right:60px;top:120px}}
-.big{{font-size:150px;color:#fff;margin-top:22px}}
-.from{{font:700 22px/1 'Montserrat',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.65);margin-top:58px}}
-.who{{font-family:'Bebas Neue';font-size:76px;line-height:.95;margin-top:8px}}
-.who.g{{color:var(--gold)}}
-.arrow{{width:4px;height:44px;background:var(--red);margin:18px 0 18px 6px}}
-.line{{font:600 25px/1.45 'Open Sans',sans-serif;color:rgba(255,255,255,.85);margin-top:54px;text-wrap:pretty}}
-.credit{{left:22px;bottom:22px}}""", """
-<div class="photo"></div>
-<div class="credit">Photo: Ced Jay Photography</div>
+.ph{{position:absolute;top:0;width:540px;height:700px;background-size:cover;background-position:center}}
+.ph.l{{left:0;background-image:url('{pimg}')}}
+.ph.r{{left:540px;background-image:url('{mimg}')}}
+.ph:after{{content:'';position:absolute;inset:0;background:linear-gradient(transparent 62%,rgba(18,18,18,.92))}}
+.lab{{position:absolute;bottom:24px;left:30px;z-index:1}}
+.lab .n{{font-family:'Bebas Neue';font-size:58px;line-height:.9}}
+.lab .y{{font:800 18px/1 'Montserrat',sans-serif;letter-spacing:.16em;color:var(--gold);margin-top:6px}}
+.bar{{position:absolute;left:0;right:0;top:700px;height:8px;background:var(--red)}}
+.wrap{{position:absolute;left:60px;right:60px;top:748px}}
+.big{{font-size:120px;color:#fff;margin-top:14px}}
+.line{{font:600 25px/1.4 'Open Sans',sans-serif;color:rgba(255,255,255,.85);margin-top:14px}}
+.credit{{left:16px;top:14px;font-size:12px;z-index:2}}""", """
+<div class="ph l"><div class="lab"><div class="n">COACH PIRON</div><div class="y">HEAD COACH · 2011&ndash;2026</div></div></div>
+<div class="ph r"><div class="lab"><div class="n" style="color:var(--gold)">COACH THERIAULT</div><div class="y">BATAVIA CLASS OF 2009</div></div></div>
+<div class="bar"></div>
+<div class="credit">Piron photo: Ced Jay Photography</div>
 <div class="wrap">
-  <div class="kick">Bulldog Football</div>
+  <div class="kick">Batavia Bulldog Football</div>
   <div class="bebas big">THE NEXT CHAPTER</div>
-  <div class="from">From</div>
-  <div class="who">COACH PIRON</div>
-  <div class="arrow"></div>
-  <div class="from" style="margin-top:0">To</div>
-  <div class="who g">COACH THERIAULT</div>
   <div class="line">Sixteen seasons and a state title. Now the whistle passes to a Bulldog he&nbsp;mentored.</div>
+</div>"""))
+
+# ── C2. MENTOR (the 2019 camp-sponsor photo of the two of them) ──────────
+camp = f"{CL}/c_fill,ar_1080:556,g_auto,w_1080,q_auto:good/v1793302951/bataviail/pages/bulldog-nation/mike/camp-sponsors-2019.jpg"
+G.append(page("mentor-square", 1080, 1080, f"""
+.ph{{position:absolute;left:0;top:0;width:1080px;height:556px;background:url('{camp}') center/cover}}
+.bar{{position:absolute;left:0;right:0;top:556px;height:8px;background:var(--red)}}
+.cap{{position:absolute;left:24px;top:516px;font:700 15px/1 'Montserrat',sans-serif;letter-spacing:.08em;text-transform:uppercase;background:rgba(18,18,18,.8);padding:7px 10px}}
+.wrap{{position:absolute;left:80px;right:80px;top:612px}}
+.q{{font:800 50px/1.25 'Montserrat',sans-serif;text-wrap:balance}}
+.q:before{{content:'\\201C';color:var(--red);font-family:'Bebas Neue';font-size:110px;line-height:0;vertical-align:-.42em;margin-right:6px}}
+.who{{font-family:'Bebas Neue';font-size:50px;color:var(--gold);margin-top:30px;line-height:1}}
+.role{{font:700 19px/1.3 'Montserrat',sans-serif;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.75);margin-top:6px}}""", """
+<div class="ph"></div><div class="bar"></div>
+<div class="cap">Theriault &amp; Piron · 2019 summer camp</div>
+<div class="wrap">
+  <div class="q">Coach Piron is one of my greatest mentors, on the field and in every part of&nbsp;life.</div>
+  <div class="who">MIKE THERIAULT</div>
+  <div class="role">Head Football Coach</div>
 </div>"""))
 
 # ── D/E. QUOTE CARDS (square) ────────────────────────────────────────────
