@@ -32,7 +32,7 @@ In 16 seasons as head coach, Piron went 159–32, including 37–13 in the playo
 
 Together, the Gaspari and Piron Bulldogs went 282–112. Piron is a member of the Illinois High School Football Coaches Association Hall of Fame (Class of 2026), and he co-founded the Jr. Bulldog Camp and Batavia Youth Football, the youth program Theriault now leads.
 
-"Batavia has always been my home," Piron said. "To have had the opportunity to lead a program that has been such a big part of our lives, right here in my hometown, is something I will always be grateful for."
+"Batavia has always been my home," Piron said. "To have had the opportunity to lead a program that has been such a big part of our lives, right here in my hometown, is something I will always be grateful for. I am so grateful to my wife, Joanne, and our children, Peyton, Alex, and Tyler. They have been part of every step of this journey…"
 
 "I am incredibly proud of what we have built together, and I am excited for Coach Theriault as he takes on this opportunity," he added. "He has my full support, and I wish him, the coaches, and our players nothing but success. This isn't goodbye to Batavia Football. I will always be a Bulldog."
 
