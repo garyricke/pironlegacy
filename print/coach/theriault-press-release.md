@@ -4,7 +4,7 @@ title: "DRAFT — Batavia names Mike Theriault head football coach"
 
 **[DRAFT. Fill every item in square brackets before release. Items marked (confirm) come from public sources and should be checked.]**
 
-BATAVIA HIGH SCHOOL ATHLETICS · FOR IMMEDIATE RELEASE · [date]
+BATAVIA HIGH SCHOOL ATHLETICS · FOR IMMEDIATE RELEASE · December 4, 2026
 
 # Batavia names Mike Theriault head football coach
 
@@ -16,9 +16,11 @@ BATAVIA HIGH SCHOOL ATHLETICS · FOR IMMEDIATE RELEASE · [date]
 
 ## A Bulldog through and through
 
-Theriault played two varsity seasons for Batavia under Coach Mike Gaspari, earning all-conference honors and serving as a team captain as a senior (confirm). He went on to play linebacker at Benedictine University from 2009 to 2012 (confirm).
+Theriault played two varsity seasons for Batavia under Coach Mike Gaspari, earning all-conference honors and serving as a team captain as a senior. He went on to play linebacker at Benedictine University from 2009 to 2012.
 
-After a year as a math aide at Glenbard South, he came home to Batavia High School. He has been the Bulldogs' head freshman football coach for about a dozen years and helps run the program's strength and speed training. He also coaches the jumps and sprints in track and field, serves as president of Batavia Youth Football, and founded the Batavia Track Club, which brings high school athletes back to coach fifth- through eighth-graders. In the classroom he is the school's Work-Based Learning Coordinator and teaches its Education Pathways course for future teachers. [Optional: He and his wife, Bridgett, have three daughters.]
+After a year of coaching and teaching at Glenbard South, he came home to Batavia High School. He has been the Bulldogs' head freshman football coach for about a dozen years and helps lead the program's strength and speed training. He is committed to Batavia's youth and community, serving as president of Batavia Youth Football and as founder of the Batavia Track Club, and he also coaches the jumps and sprints for Bulldog track and field. In the classroom, he started out teaching math and now serves as the school's Work-Based Learning Coordinator, teaching the Education Pathways course for future teachers and Field Experience, the school's internship course.
+
+His most important team is at home. He and his wife, Bridgett, are proud parents of three daughters.
 
 "It is an honor to carry on the Bulldog legacy and to follow in the footsteps of Coach Gaspari and Coach Piron," Theriault said. "Coach Piron is one of my greatest mentors, on the field and in every part of life, and I am so excited to keep building our program on the great work that he and Coach Gaspari have done."
 

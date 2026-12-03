@@ -19,6 +19,10 @@
      (the source of the Word download). Edit both, then re-run pandoc:
        pandoc print/coach/theriault-press-release.md -o print/coach/Theriault-head-coach-press-release-DRAFT.docx
        Fact sheet PDF: edit the #facts table here, then run print/coach/fact-sheet.sh.
+       Media email files (Cloudinary raw, piron-legacy/coach/media/, linked from MEDIA in the script):
+       print/coach/fact-sheet.sh also prints media/Theriault-Piron-fact-sheet.pdf; python3 print/coach/bios.py
+       builds bios-media.html (print it to media/Theriault-Piron-bios.pdf). Re-upload both, then bump
+       the versions in MEDIA and in the #release buttons.
      Social graphics: print/coach/social.py → ./render.sh → Cloudinary
      piron-legacy/coach/. Never invent Piron's record: red = unknown.
      ═══════════════════════════════════════════════════════════════════ -->
@@ -84,6 +88,10 @@ h2{font-size:1.5rem;margin:0 0 6px}
 .post{display:grid;grid-template-columns:220px 1fr;gap:26px;padding:26px 0;border-top:1px solid var(--line)}
 .post:first-of-type{border-top:0;padding-top:0}
 .post img{width:100%;border-radius:6px;display:block}
+.btn.done{background:#1a7f37}
+.em-h{font-size:1.25rem;margin:46px 0 6px}
+.em-prev{border:1px solid var(--line);border-radius:10px;padding:24px;background:#fff;max-width:700px}
+.post .slides{display:flex;gap:8px;margin-top:8px}.post .slides img{width:calc(50% - 4px)}
 .post .pdl{display:flex;flex-direction:column;gap:6px;margin-top:10px}
 .post .pdl a{font:700 .78rem 'Montserrat',sans-serif;color:var(--red);text-decoration:none;display:inline-flex;gap:6px;align-items:center}
 .post h3{font-size:1.1rem;margin:0 0 4px}
@@ -142,7 +150,7 @@ table.facts td:last-child{font-size:.82rem;color:var(--muted);width:30%}
     </div>
 
     <div class="release" id="rel-text">
-      <div class="fir">Batavia High School Athletics · For Immediate Release · <span class="tbd">[date]</span></div>
+      <div class="fir">Batavia High School Athletics · For Immediate Release · December&nbsp;4,&nbsp;2026</div>
       <h3>Batavia names Mike Theriault head football&nbsp;coach</h3>
       <p class="deck">A Bulldog alum and longtime assistant succeeds Dennis Piron, who retires after 16 seasons as head coach and 38 years with the&nbsp;program</p>
 
@@ -151,8 +159,9 @@ table.facts td:last-child{font-size:.82rem;color:var(--muted);width:30%}
       <p>“Mike’s passion for the game, commitment to developing young men, and dedication to the Bulldog community make him a great fit to lead our football program,” said Mark Anderson, Batavia’s Associate Principal for Operations and Athletics. “We are excited for this next chapter of Bulldog&nbsp;Football!”</p>
 
       <h4>A Bulldog through and&nbsp;through</h4>
-      <p>Theriault played <span class="chk">two varsity seasons</span> for Batavia under Coach Mike Gaspari<span class="chk">, earning all-conference honors and serving as a team captain as a senior</span>. He went on to play linebacker at <span class="chk">Benedictine University from 2009 to 2012</span>.</p>
-      <p>After a year as a math aide at Glenbard South, he came home to Batavia High School. He has been the Bulldogs’ head freshman football coach for about a dozen years and helps run the program’s strength and speed training. He also coaches the jumps and sprints in track and field, serves as president of Batavia Youth Football, and founded the Batavia Track Club, which brings high school athletes back to coach fifth- through eighth-graders. In the classroom he is the school’s Work-Based Learning Coordinator and teaches its Education Pathways course for future teachers. <span class="tbd">[Optional: He and his wife, Bridgett, have three daughters.]</span></p>
+      <p>Theriault played two varsity seasons for Batavia under Coach Mike Gaspari, earning all-conference honors and serving as a team captain as a senior. He went on to play linebacker at Benedictine University from 2009 to&nbsp;2012.</p>
+      <p>After a year of coaching and teaching at Glenbard South, he came home to Batavia High School. He has been the Bulldogs’ head freshman football coach for about a dozen years and helps lead the program’s strength and speed training. He is committed to Batavia’s youth and community, serving as president of Batavia Youth Football and as founder of the Batavia Track Club, and he also coaches the jumps and sprints for Bulldog track and field. In the classroom, he started out teaching math and now serves as the school’s Work-Based Learning Coordinator, teaching the Education Pathways course for future teachers and Field Experience, the school’s internship&nbsp;course.</p>
+      <p>His most important team is at home. He and his wife, Bridgett, are proud parents of three&nbsp;daughters.</p>
       <p>“It is an honor to carry on the Bulldog legacy and to follow in the footsteps of Coach Gaspari and Coach Piron,” Theriault said. “Coach Piron is one of my greatest mentors, on the field and in every part of life, and I am so excited to keep building our program on the great work that he and Coach Gaspari have&nbsp;done.”</p>
       <p>“We have outstanding coaches and outstanding athletes here,” he added. “This school and this community mean everything to us, and I can’t wait to get&nbsp;started.”</p>
 
@@ -165,6 +174,16 @@ table.facts td:last-child{font-size:.82rem;color:var(--muted);width:30%}
       <p class="end">###</p>
       <p style="font-size:.88rem;color:var(--muted)"><b>Media contact:</b> Mark Anderson, Associate Principal, Operations &amp; Athletics, Batavia High School · 630.937.8614 · mark.anderson@bps101.net</p>
     </div>
+
+    <h3 class="em-h" id="media-email-h">Media email</h3>
+    <p class="sub">The release formatted to paste into an email to reporters, with buttons for the fact sheet, both coach bios and a photo download. Click copy, then paste into a new email. Fill any red blanks in the release first: the email copies whatever the release above says.</p>
+    <div class="row">
+      <button class="btn copy-email" type="button"><svg class="i" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><span>Copy media email</span></button>
+      <a class="btn ghost" href="https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796322189/piron-legacy/coach/media/Theriault-Piron-fact-sheet.pdf" target="_blank" rel="noopener">Media fact sheet (PDF)</a>
+      <a class="btn ghost" href="https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796322190/piron-legacy/coach/media/Theriault-Piron-bios.pdf" target="_blank" rel="noopener">Coach bios (PDF)</a>
+      <a class="btn ghost" href="https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796322191/piron-legacy/coach/media/Batavia-football-photos.zip">Photos (ZIP)</a>
+    </div>
+    <div class="em-prev" id="media-email"></div>
   </div>
 </section>
 
@@ -172,7 +191,7 @@ table.facts td:last-child{font-size:.82rem;color:var(--muted);width:30%}
 <section id="social">
   <div class="wrap">
     <h2>Social posts</h2>
-    <p class="sub">Each graphic comes with captions sized for its platform. Suggested order: the announcement first, the thank-you to Coach Piron the same day or the next, then the handoff, mentor and quote cards over the following week. Graphics using Ced Jay’s photos should keep the credit.</p>
+    <p class="sub">Three posts on Friday, December&nbsp;4: the thank-you to Coach Piron at 8:00&nbsp;a.m., the announcement with the press release at 10:30&nbsp;a.m., and the next chapter at noon. Each comes with captions sized for its platform. Graphics using Ced Jay’s photos should keep the&nbsp;credit.</p>
     <div id="posts"></div>
   </div>
 </section>
@@ -213,9 +232,9 @@ table.facts td:last-child{font-size:.82rem;color:var(--muted);width:30%}
     <p class="sub">Short bios for programs, websites and introductions.</p>
     <div class="two">
       <div class="box"><h3>Mike Theriault <button class="copy" type="button" data-el="b1">Copy</button></h3>
-        <p id="b1">Mike Theriault is the head football coach at Batavia High School. A 2009 Batavia graduate, he played two varsity seasons for the Bulldogs under Coach Mike Gaspari and went on to play linebacker at Benedictine University. Now in his 13th year at BHS, he was the head freshman football coach for about a dozen seasons and coaches the jumps and sprints in track and field. He is president of Batavia Youth Football and founded the Batavia Track Club for fifth- through eighth-graders. In the classroom he is the Work-Based Learning Coordinator and teaches the Education Pathways course for future&nbsp;teachers.</p></div>
+        <p id="b1">Mike Theriault is the head football coach at Batavia High School. A 2009 Batavia graduate, he played two varsity seasons for the Bulldogs under Coach Mike Gaspari and went on to play linebacker at Benedictine University. Now in his 13th year at BHS, after a year of coaching and teaching at Glenbard South, he was the head freshman football coach for about a dozen seasons, helps lead the program’s strength and speed training and coaches the jumps and sprints in track and field. He is president of Batavia Youth Football and founded the Batavia Track Club. In the classroom he started out teaching math and is now the Work-Based Learning Coordinator, teaching the Education Pathways course for future teachers and Field Experience, the school’s internship course. He and his wife, Bridgett, are proud parents of three&nbsp;daughters.</p></div>
       <div class="box"><h3>Dennis Piron <button class="copy" type="button" data-el="b2">Copy</button></h3>
-        <p id="b2">Dennis Piron coached Batavia High School football for 38 years, the last 16 as head coach. A Batavia graduate who played for the Bulldogs from 1980 to 1983, he went 159–32 as head coach, with state championships in 2013 and 2017, state runner-up finishes in 2022 and 2024, and 11 conference titles. He is a member of the IHSFCA Hall of Fame (Class of 2026) and co-founded the Jr. Bulldog Camp and Batavia Youth Football. He also taught at BHS, where he led the INCubatoredu entrepreneurship course, before retiring from teaching in&nbsp;2026.</p></div>
+        <p id="b2">Dennis Piron coached Batavia High School football for 38 years, the last 16 as head coach. A Batavia graduate who played for the Bulldogs from 1980 to 1983, he went 159–32 as head coach, with state championships in 2013 and 2017, state runner-up finishes in 2022 and 2024, and 11 conference titles. He is a member of the IHSFCA Hall of Fame (Class of 2026) and co-founded the Jr. Bulldog Camp and Batavia Youth Football. He began teaching math at BHS in 2000 and later led the school’s INCubatoredu entrepreneurship course, retiring from the classroom in&nbsp;2026.</p></div>
     </div>
   </div>
 </section>
@@ -245,8 +264,8 @@ table.facts td:last-child{font-size:.82rem;color:var(--muted);width:30%}
       <tr><td>Playoff streak</td><td><span class="chk">16 straight years</span>; 29 appearances since 1991. Not used in the release: there were no IHSA playoffs in 2020.</td><td>Coach Piron’s Oct 30 sponsor email</td></tr>
       <tr><td>Gaspari + Piron record</td><td>282–112 (Gaspari 123–80, Piron 159–32)</td><td>Mike Theriault, Dec 3 2026</td></tr>
       <tr><td>Piron as a player</td><td>Batavia, 1980–83, #89</td><td>Piron family</td></tr>
-      <tr><td>Theriault as a player</td><td>Batavia 2009, <span class="chk">two varsity seasons, all-conference, captain</span>; Benedictine University linebacker, 2009–12</td><td><a href="https://benueagles.com/roster.aspx?rp_id=1896" target="_blank" rel="noopener">Benedictine roster bio</a></td></tr>
-      <tr><td>Theriault at BHS</td><td>13th year (14th overall, after a year at Glenbard South); head freshman football coach ~12 years; track &amp; field jumps and sprints, 13 years at BHS; Work-Based Learning Coordinator; Education Pathways instructor</td><td>Mike, Bulldog Nation Stories interview, Oct 28 2026</td></tr>
+      <tr><td>Theriault as a player</td><td>Batavia, 2005–2008 (Class of 2009): two varsity seasons, all-conference, team captain; Benedictine University linebacker, 2009–12</td><td><a href="https://benueagles.com/roster.aspx?rp_id=1896" target="_blank" rel="noopener">Benedictine roster bio</a></td></tr>
+      <tr><td>Theriault at BHS</td><td>13th year (after a year of coaching and teaching at Glenbard South); head freshman football coach ~12 years; helps lead strength and speed training; track &amp; field jumps and sprints; started out teaching math; Work-Based Learning Coordinator, teaching Education Pathways and Field Experience (internship course)</td><td>Mike Theriault, Oct 28 interview and Dec 3 2026</td></tr>
       <tr><td>Theriault in the community</td><td>President, Batavia Youth Football; founder, Batavia Track Club (grades 5–8, entering year 4)</td><td>Same interview</td></tr>
     </table>
   </div>
@@ -272,23 +291,7 @@ const DL='<svg class="i" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 const POSTS=[
- {t:'Announcement',when:'Post first. Feed, story and X/Facebook sizes.',img:G('announce-feed',1796305596),
-  files:[['Feed 1080×1350','announce-feed',1796305596],['Story 1080×1920','announce-story',1796305597],['X / Facebook 1200×675','announce-wide',1796305598]],
-  caps:[
-   ['Instagram / Facebook',`Please welcome Mike Theriault as the next head coach of Batavia Bulldog Football!
-
-A 2009 Batavia graduate, Coach Theriault played linebacker at Benedictine University before coming home to teach and coach. He has led the Bulldog freshman team for about a dozen years, serves as president of Batavia Youth Football and founded the Batavia Track Club. He succeeds Coach Dennis Piron, who retires after 16 seasons as head coach and 38 years with the program.
-
-"It is an honor to carry on the Bulldog legacy and follow in the footsteps of Coach Gaspari and Coach Piron." – Coach Theriault
-
-It's a great day to be a Bulldog!
-
-#BataviaBulldogs #BulldogFootball`],
-   ['X',`Batavia Bulldog Football has a new head coach: Batavia '09 grad and longtime assistant Mike Theriault. He succeeds Dennis Piron, who retires after 16 seasons as head coach, two state titles and 38 years with the program.
-
-It's a great day to be a Bulldog! #BataviaBulldogs`],
-   ['Story',`Use the story graphic with a link sticker to the full announcement on the BHS website.`]]},
- {t:'Thank you, Coach Piron',when:'Same day or the day after the announcement.',img:G('thanks-feed',1796316996),
+ {t:'Thank you, Coach Piron',when:'Friday 8:00 a.m. Starts the day. Feed and story sizes.',slides:[G('thanks-feed',1796316996)],
   files:[['Feed 1080×1350','thanks-feed',1796316996],['Story 1080×1920','thanks-story',1796316997]],
   caps:[
    ['Instagram / Facebook',`Thank you, Coach Piron.
@@ -304,40 +307,46 @@ Generations of Bulldogs learned what it means to work, to compete and to show up
 
 📷 Ced Jay Photography`],
    ['Optional add-on (scholarship)',`Want to say thank you? The Dennis Piron Legacy Scholarship sends Batavia students to college, trade school or an apprenticeship, every year, forever: pironlegacy.org`]]},
- {t:'The next chapter',when:'A handoff post bridging the two coaches.',img:G('next-chapter-square',1796316998),
-  files:[['Square 1080×1080','next-chapter-square',1796316998]],
+ {t:'Announcement, with Mark’s and Mike’s quotes',when:'Friday 10:30 a.m., with the press release. Post as a carousel: the announcement, then the two quote cards. Story and X/Facebook sizes too.',
+  slides:[G('announce-feed',1796305596),G('quote-anderson',1796304826),G('quote-theriault',1796305602)],
+  files:[['Slide 1 · Announcement 1080×1350','announce-feed',1796305596],['Slide 2 · Mark Anderson quote 1080×1080','quote-anderson',1796304826],['Slide 3 · Coach Theriault quote 1080×1080','quote-theriault',1796305602],['Story 1080×1920','announce-story',1796305597],['X / Facebook 1200×675','announce-wide',1796305598]],
+  caps:[
+   ['Instagram / Facebook',`Please welcome Mike Theriault as the next head coach of Batavia Bulldog Football!
+
+A 2009 Batavia graduate, Coach Theriault played linebacker at Benedictine University before coming home to teach and coach. He has led the Bulldog freshman team for about a dozen years, serves as president of Batavia Youth Football and founded the Batavia Track Club. He succeeds Coach Dennis Piron, who retires after 16 seasons as head coach and 38 years with the program.
+
+"Mike's passion for the game, commitment to developing young men, and dedication to the Bulldog community make him a great fit to lead our football program. We are excited for this next chapter of Bulldog Football!" – Mark Anderson, Associate Principal for Operations and Athletics
+
+"It is an honor to carry on the Bulldog legacy and to follow in the footsteps of Coach Gaspari and Coach Piron." – Coach Theriault
+
+It's a great day to be a Bulldog!
+
+#BataviaBulldogs #BulldogFootball`],
+   ['X',`Batavia Bulldog Football has a new head coach: Batavia '09 grad Mike Theriault, succeeding Dennis Piron.
+
+"It is an honor to carry on the Bulldog legacy." – Coach Theriault
+
+It's a great day to be a Bulldog! #BataviaBulldogs`],
+   ['Story',`Use the story graphic with a link sticker to the full announcement on the BHS website.`]]},
+ {t:'The next chapter, with the mentor photo',when:'Friday noon. Post as a carousel: The Next Chapter, then the 2019 camp photo of the two of them.',
+  slides:[G('next-chapter-square',1796316998),G('mentor-square',1796305599)],
+  files:[['Slide 1 · The Next Chapter 1080×1080','next-chapter-square',1796316998],['Slide 2 · Mentor 1080×1080','mentor-square',1796305599]],
   caps:[
    ['Instagram / Facebook / X',`From Coach Piron to Coach Theriault.
 
-Sixteen seasons and two state titles. Now the whistle passes to a Bulldog he mentored. The next chapter of Bulldog Football starts now.
+Sixteen seasons and two state titles. Now the whistle passes to a Bulldog he mentored.
+
+"Coach Piron is one of my greatest mentors, on the field and in every part of life." – Head Coach Mike Theriault
+
+That's the two of them at summer camp in 2019. Same program, next chapter. It starts now.
 
 #BataviaBulldogs
 
-📷 Ced Jay Photography`]]},
- {t:'Mentor',when:'Pairs well with the thank-you post. The photo is the two of them at the 2019 summer camp.',img:G('mentor-square',1796305599),
-  files:[['Square 1080×1080','mentor-square',1796305599]],
-  caps:[
-   ['Instagram / Facebook / X',`"Coach Piron is one of my greatest mentors, on the field and in every part of life." – Head Coach Mike Theriault
-
-Summer camp, 2019. Same field, same program, next chapter.
-
-#BataviaBulldogs`]]},
- {t:'Quote: Coach Theriault',when:'Later in the week.',img:G('quote-theriault',1796305602),
-  files:[['Square 1080×1080','quote-theriault',1796305602]],
-  caps:[
-   ['Instagram / Facebook / X',`"Coach Piron is one of my greatest mentors, on the field and in every part of life, and I am so excited to keep building our program on the great work that he and Coach Gaspari have done." – Head Coach Mike Theriault
-
-#BataviaBulldogs`]]},
- {t:'Quote: Mark Anderson',when:'Later in the week.',img:G('quote-anderson',1796304826),
-  files:[['Square 1080×1080','quote-anderson',1796304826]],
-  caps:[
-   ['Instagram / Facebook / X',`"We are excited for this next chapter of Bulldog Football!" – Mark Anderson, Associate Principal, Operations & Athletics
-
-Welcome, Coach Theriault. #BataviaBulldogs`]]},
+📷 Coach Piron: Ced Jay Photography`]]},
 ];
 document.getElementById('posts').innerHTML=POSTS.map(p=>`
  <div class="post">
-  <div><img src="${p.img.view}" alt="${esc(p.t)} graphic" loading="lazy">
+  <div><img src="${p.slides[0].view}" alt="${esc(p.t)} graphic" loading="lazy">${p.slides.length>1?`<div class="slides">${p.slides.slice(1).map(g=>`<img src="${g.view}" alt="Next carousel slide" loading="lazy">`).join('')}</div>`:''}
    <div class="pdl">${p.files.map(([l,id,v])=>`<a href="${G(id,v).dl}">${DL}${esc(l)}</a>`).join('')}</div></div>
   <div><h3>${esc(p.t)}</h3><p class="when">${esc(p.when)}</p>
    ${p.caps.map(([k,t])=>`<div class="cap"><div class="cap-head"><b>${esc(k)}</b><button class="copy" type="button" data-t="${esc(t)}">Copy</button></div><pre>${esc(t)}</pre></div>`).join('')}</div>
@@ -354,8 +363,7 @@ document.getElementById('photo-grid-m').innerHTML=MPH.map(([id,v,t,ext])=>{const
 const PH=[['cards/headcoach-fay',1787076273,'Arms crossed at dusk'],['cards/moment-fay',1787076275,'Pointing, all smiles'],
  ['cedjay/cedjay-piron-01',1792181318,'Sideline laugh'],['cedjay/cedjay-piron-02',1792181319,'Walking the sideline'],
  ['cedjay/cedjay-piron-03',1792181319,'Game night'],['cedjay/cedjay-piron-04',1792181320,'Pregame, ball in hand'],
- ['cedjay/cedjay-piron-05',1792181321,'Batavia vs. Geneva'],['cedjay/cedjay-piron-06',1792181322,'Postgame'],
- ['cedjay/cedjay-piron-07',1792181322,'Headset on'],['cedjay/cedjay-piron-08',1792181323,'Calling it in']];
+ ['cedjay/cedjay-piron-05',1792181321,'Batavia vs. Geneva'],['cedjay/cedjay-piron-06',1792181322,'Postgame']];
 document.getElementById('photo-grid').innerHTML=PH.map(([id,v,t])=>{const n=id.split('/').pop();return `
  <div class="card"><div class="th photo"><img src="${CL}/f_auto,q_auto,c_fill,ar_3:2,g_auto:faces,w_600/v${v}/piron-legacy/${id}.jpg" alt="Dennis Piron: ${esc(t)}" loading="lazy"></div>
   <div class="meta"><div class="t">${esc(t)}</div><div class="d">Photo: Ced Jay Photography</div>
@@ -377,6 +385,43 @@ function releaseHTML(el){
   }
   return out.join('\n\n')+'\n';
 }
+// Media email: the release as email-safe HTML (inline styles, table buttons), built from #rel-text.
+const MEDIA={
+  hero:'https://res.cloudinary.com/dsbllwpbh/image/upload/f_jpg,q_auto:good,w_1200/v1796305598/piron-legacy/coach/announce-wide.png',
+  facts:'https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796322189/piron-legacy/coach/media/Theriault-Piron-fact-sheet.pdf',
+  bios:'https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796322190/piron-legacy/coach/media/Theriault-Piron-bios.pdf',
+  photos:'https://res.cloudinary.com/dsbllwpbh/raw/upload/v1796322191/piron-legacy/coach/media/Batavia-football-photos.zip'};
+function mediaEmailHTML(el){
+  const c=el.cloneNode(true);
+  c.querySelectorAll('span.tbd,span.chk').forEach(x=>x.replaceWith(...x.childNodes));
+  const P='margin:0 0 14px;font-size:15px;line-height:1.6;color:#1a1a1a;';
+  const btn=(href,label)=>`<td bgcolor="#AC161D" style="background-color:#AC161D;border-radius:6px;padding:10px 16px;"><a href="${href}" style="color:#ffffff;text-decoration:none;font-weight:bold;font-size:14px;font-family:Arial,Helvetica,sans-serif;"><font color="#ffffff">${label}</font></a></td>`;
+  const gap='<td width="8" style="font-size:0;line-height:0;">&nbsp;</td>';
+  const buttons=`<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:4px 0 22px;"><tr>${btn(MEDIA.facts,'Fact sheet (PDF)')}${gap}${btn(MEDIA.bios,'Coach bios (PDF)')}${gap}${btn(MEDIA.photos,'Download photos')}</tr></table>`;
+  const out=[`<img src="${MEDIA.hero}" width="600" alt="Batavia names Mike Theriault head football coach" style="display:block;width:600px;max-width:100%;height:auto;border:0;margin:0 0 18px;">`];
+  for(const n of c.children){
+    const h=n.innerHTML.replace(/\s+/g,' ').trim(); if(!h) continue;
+    if(n.classList.contains('fir')) out.push(`<p style="margin:0 0 8px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:bold;color:#AC161D;">${h}</p>`);
+    else if(n.tagName==='H3') out.push(`<h1 style="margin:0 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:26px;line-height:1.2;color:#141414;">${h}</h1>`);
+    else if(n.classList.contains('deck')) out.push(`<p style="margin:0 0 18px;font-size:16px;line-height:1.5;font-style:italic;color:#444444;">${h}</p>`, buttons);
+    else if(n.tagName==='H4') out.push(`<h2 style="margin:22px 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:18px;color:#141414;">${h}</h2>`);
+    else if(n.classList.contains('end')) out.push(`<p style="margin:18px 0 6px;font-size:14px;color:#1a1a1a;"><b>Photos, fact sheet and bios:</b></p>`, buttons, `<p style="margin:6px 0 18px;text-align:center;letter-spacing:4px;color:#1a1a1a;">###</p>`);
+    else out.push(`<p style="${P}">${h.replace(/ class="[^"]*"/g,'')}</p>`);
+  }
+  return `<div style="max-width:600px;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a;">${out.join('\n')}</div>`;
+}
+const relEl=document.getElementById('rel-text');
+document.getElementById('media-email').innerHTML=mediaEmailHTML(relEl);
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('.copy-email'); if(!b) return;
+  const h=mediaEmailHTML(relEl), tmp=document.createElement('div'); tmp.innerHTML=h;
+  const t=tmp.innerText;
+  try{await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([h],{type:'text/html'}),'text/plain':new Blob([t],{type:'text/plain'})})])}
+  catch{try{await navigator.clipboard.writeText(t)}catch{return}}
+  const lab=b.querySelector('span'), old=lab.textContent;
+  b.classList.add('done'); lab.textContent='Copied: paste into your email';
+  setTimeout(()=>{b.classList.remove('done');lab.textContent=old},2200);
+});
 document.addEventListener('click',async e=>{
   const b=e.target.closest('.copy,.copy-el,.copy-html'); if(!b) return;
   const t=b.classList.contains('copy-html') ? releaseHTML(document.getElementById(b.dataset.el))

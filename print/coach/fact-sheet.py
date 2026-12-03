@@ -50,3 +50,22 @@ a{{color:var(--red);text-decoration:none}}
 </html>
 """
 (HERE / "fact-sheet.html").write_text(html)
+
+# ── Media version: what reporters get from the media email. No draft label, no
+# confirm highlights, no source column, and no internal-only rows.
+DROP = ("Playoff streak",)
+rows = re.findall(r"<tr>.*?</tr>", table, re.S)
+keep = []
+for r in rows:
+    if any(f"<td>{d}</td>" in r for d in DROP): continue
+    r = re.sub(r'<span class="chk">(.*?)</span>', r"\1", r, flags=re.S)
+    r = re.sub(r"<t([dh])>(?:(?!<t[dh]>).)*?</t\1></tr>$", "</tr>", r, flags=re.S)  # drop last cell
+    keep.append(r)
+mtable = '<table class="facts">' + "\n".join(keep) + "</table>"
+media = html.replace(table, mtable)
+media = media.replace('<div class="tag">Draft<br>Embargoed until BHS&nbsp;announces</div>', '<div class="tag">Batavia High School<br>December&nbsp;4,&nbsp;2026</div>')
+media = re.sub(r'<p class="note">.*?</p>', '<p class="note">Key facts for the December&nbsp;4,&nbsp;2026 announcement that Mike Theriault succeeds Dennis Piron as Batavia’s head football&nbsp;coach.</p>', media, flags=re.S)
+media = media.replace("td:last-child{{width:26%;font-size:7.9pt;color:var(--muted)}}", "")
+media = media.replace("td:last-child{width:26%;font-size:7.9pt;color:var(--muted)}", "td:first-child{width:30%}")
+media = media.replace('<span>Full press&nbsp;kit: pironlegacy.org/coach</span>', '')
+(HERE / "fact-sheet-media.html").write_text(media)
