@@ -18,6 +18,7 @@
      The release text below must match print/coach/theriault-press-release.md
      (the source of the Word download). Edit both, then re-run pandoc:
        pandoc print/coach/theriault-press-release.md -o print/coach/Theriault-head-coach-press-release-DRAFT.docx
+       Fact sheet PDF: edit the #facts table here, then run print/coach/fact-sheet.sh.
      Social graphics: print/coach/social.py → ./render.sh → Cloudinary
      piron-legacy/coach/. Never invent Piron's record: red = unknown.
      ═══════════════════════════════════════════════════════════════════ -->
@@ -224,6 +225,9 @@ table.facts td:last-child{font-size:.82rem;color:var(--muted);width:30%}
   <div class="wrap">
     <h2>Fact sheet</h2>
     <p class="sub">Every number in this kit, with where it came from. Confirm the blue ones before release.</p>
+    <div class="row" style="margin-bottom:18px">
+      <a class="btn" href="/print/coach/Theriault-press-kit-fact-sheet-DRAFT.pdf" download><svg class="i" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>Download fact sheet (PDF)</a>
+    </div>
     <table class="facts">
       <tr><th>Fact</th><th>Detail</th><th>Source</th></tr>
       <tr><td>Piron with the program</td><td>38 years: 2 as sophomore coach, 20 as defensive coordinator, 16 as head coach</td><td>Mike Theriault, Dec 3 2026; <a href="https://chicago.suntimes.com/high-school-football/2026/08/10/batavia-football-ihsa" target="_blank" rel="noopener">Chicago Sun-Times, Aug 10 2026</a></td></tr>
