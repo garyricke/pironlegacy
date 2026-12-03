@@ -30,7 +30,7 @@ His most important team is at home. He and his wife, Bridgett, are proud parents
 
 Piron, himself a Batavia graduate who played for the Bulldogs from 1980 to 1983, joined the staff in 1989 as the sophomore coach. He spent 20 seasons, 1991 to 2010, as Gaspari's varsity defensive coordinator before taking over as head coach in 2011.
 
-In 16 seasons as head coach, Piron went 159–32, including 37–13 in the playoffs. His teams won state championships in 2013 and 2017, the first two in program history, finished as state runner-up in 2022 and 2024, and reached the semifinals in 2011, 2018, 2023 and 2025. The Bulldogs won 11 conference titles under Piron, and 19 of his players earned first-team all-state honors. His 2026 team finished 8–3, second in the DuKane Conference, and won a first-round playoff game.
+In 16 seasons as head coach, Piron went 159–32, including 37–13 in the playoffs. His teams made the playoffs every year the IHSA held them, part of a streak of 16 straight appearances that began in Gaspari's final season. His teams won state championships in 2013 and 2017, the first two in program history, finished as state runner-up in 2022 and 2024, and reached the semifinals in 2011, 2018, 2023 and 2025. The Bulldogs won 11 conference titles under Piron, and 19 of his players earned first-team all-state honors. His 2026 team finished 8–3, second in the DuKane Conference, and won a first-round playoff game.
 
 Together, the Gaspari and Piron Bulldogs went 282–112. Piron is a member of the Illinois High School Football Coaches Association Hall of Fame (Class of 2026), and he co-founded the Jr. Bulldog Camp and Batavia Youth Football, the youth program Theriault now leads.
 

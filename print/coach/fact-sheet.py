@@ -53,7 +53,7 @@ a{{color:var(--red);text-decoration:none}}
 
 # ── Media version: what reporters get from the media email. No draft label, no
 # confirm highlights, no source column, and no internal-only rows.
-DROP = ("Playoff streak",)
+DROP = ()
 rows = re.findall(r"<tr>.*?</tr>", table, re.S)
 keep = []
 for r in rows:
