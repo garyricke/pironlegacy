@@ -9,7 +9,7 @@ Every card inherits print/card03/card03.html's press geometry (2.5x3.5 trim,
 
 RULES baked into this copy (see project memory):
   - Never invent his stats. Only facts that are public or that Dennis/his
-    family/Gary confirmed: 1980-83, #89, receiver, ~700 INCubator students,
+    family/Gary confirmed: 1980-83, receiver (photo shows #89; Dennis, Dec 4 2026: he wore #81 on varsity and in college), ~700 INCubator students,
     10 years, retired from teaching 2026, 8-3 in 2026. "16 straight playoff
     years" is a PROGRAM streak (may predate him as HC) -- keep it off his cards.
   - Joke stat lines must read as jokes (CARRIES 0, BEAR 1), never as records.
@@ -74,12 +74,12 @@ CARDS = [
             "their corner.</b>",
       ask=("Went to school with him?", "Pass it on. pironlegacy.org"),
       credit="Piron family photo."),
- dict(n="04", team="BATAVIA &middot; 89", nm="DENNIS PIRON", pos="Batavia &middot; Receiver &middot; 1980&ndash;83",
+ dict(n="04", team="BATAVIA BULLDOGS", nm="DENNIS PIRON", pos="Batavia &middot; Receiver &middot; 1980&ndash;83",
       img="q_95,f_jpg/v1787077358/piron-legacy/cards/player-89-cardfront.jpg",
       alt="Dennis Piron in a Batavia football uniform, number 89",
-      bnm="THE PLAYER", bpos="Batavia Bulldogs &middot; #89",
-      stats=[("SCHOOL","BATAVIA"),("POSITION","RECEIVER"),("YEARS","1980&ndash;83"),("NUMBER","89")],
-      story="Batavia. 1980 to &rsquo;83. A receiver wearing <b>89</b>.<br><br>"
+      bnm="THE PLAYER", bpos="Batavia Bulldogs &middot; #81 Varsity",
+      stats=[("SCHOOL","BATAVIA"),("POSITION","RECEIVER"),("YEARS","1980&ndash;83"),("VARSITY NO.","81")],
+      story="Batavia. 1980 to &rsquo;83. A receiver. He&rsquo;s in 89 here; on varsity, and later in college, he wore&nbsp;<b>81</b>.<br><br>"
             "Here he&rsquo;s a Batavia kid being coached. Years later he&rsquo;d be the one doing "
             "the coaching, and eventually the teaching, which turned out to be the same job "
             "with different equipment.",
@@ -144,7 +144,7 @@ CARDS = [
       img="c_crop,x_900,y_0,w_3450,h_4078/c_fill,w_1200,h_1419,q_95,f_jpg/v1787076273/piron-legacy/cards/headcoach-fay.jpg",
       alt="Coach Dennis Piron on the sideline, arms crossed",
       bnm="THE LEGACY", bpos="Head Coach &middot; Endowed Scholarship",
-      stats=[("ALMA MATER","BATAVIA"),("WORE","#89"),("GOAL","$100,000"),("LASTS","FOREVER")],
+      stats=[("ALMA MATER","BATAVIA"),("WORE","#81"),("GOAL","$100,000"),("LASTS","FOREVER")],
       story="Friday nights, arms crossed, on the Bulldog sideline.<br><br>"
             "Endowed means the fund is never spent. It&rsquo;s invested, and what it earns pays "
             "Batavia High School scholarships for college, trade school or an apprenticeship, "
