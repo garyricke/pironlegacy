@@ -28,5 +28,17 @@ for f in card[01][0-9].html; do
   pdf "file://$PWD/.$b-proof.html" "$b-PROOF.pdf"
   rm -f ".$b-proof.html"
   pdftoppm -r 300 -png "$b-PRESS.pdf" "png/$b"
+  # CMYK press file: M13's own RGB->CMYK step smeared the woodgrain (Dec 2,
+  # order 1161473), so we hand them CMYK. No downsampling, high JPEG quality.
+  gs -q -o "$b-PRESS-CMYK.pdf" -sDEVICE=pdfwrite -sColorConversionStrategy=CMYK \
+    -sProcessColorModel=DeviceCMYK -dAutoRotatePages=/None \
+    -dDownsampleColorImages=false -dDownsampleGrayImages=false \
+    -dAutoFilterColorImages=false -dColorImageFilter=/DCTEncode -dCompressPages=false \
+    -c "<</ColorImageDict <</QFactor 0.15 /Blend 1 /HSamples [1 1 1 1] /VSamples [1 1 1 1]>> >> setdistillerparams" \
+    -f "$b-PRESS.pdf"
+  perl -0777 -i -p .kblack.pl "$b-PRESS-CMYK.pdf"   # neutral darks -> K only
+  gs -q -o ".$b-k.pdf" -sDEVICE=pdfwrite -sColorConversionStrategy=LeaveColorUnchanged \
+    -dAutoRotatePages=/None -dDownsampleColorImages=false -dDownsampleGrayImages=false \
+    "$b-PRESS-CMYK.pdf" && mv ".$b-k.pdf" "$b-PRESS-CMYK.pdf"
   echo "ok $b"
 done
